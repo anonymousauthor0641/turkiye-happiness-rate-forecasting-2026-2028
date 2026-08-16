@@ -1,0 +1,38 @@
+Repository Structure
+
+README.md
+GITHUB_SETUP.txt
+requirements.txt
+.gitignore
+
+dataset/
+  raw_data/
+    01_happiness_rate_2003_2025.csv
+    02_job_satisfaction_rate_2008_2025.csv
+    03_general_health_satisfaction_rate_2003_2022.csv
+    04_literacy_rate_2008_2025.csv
+  processed_data/
+    05_common_model_dataset_2008_2025.csv
+    06_future_exogenous_inputs_2026_2028.csv
+  model_outputs/
+    01_vif_results.csv
+    02_arimax_beta_ranking.csv
+    03_stage1_performance.csv
+    04_stage2_M0_M3_performance.csv
+    05_exploratory_forecasts_2026_2028.csv
+
+code/
+  00_create_datasets.py
+  01_vif_analysis.py
+  03_model_training_templates.py
+  04_evaluation_helpers.py
+  05_generate_figures.py
+
+documentation/
+  Methodology_Documentation.md
+  Variable_Definitions_and_Transformations.md
+  Data_Availability_Statement.txt
+  Reproducibility_Guide.md
+
+figures/
+outputs/

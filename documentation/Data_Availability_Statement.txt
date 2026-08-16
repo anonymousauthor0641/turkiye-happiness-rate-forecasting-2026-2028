@@ -1,0 +1,11 @@
+Data Availability Statement
+
+The study uses public, secondary, aggregated national indicators. This repository provides the
+study-specific extracted series, processed datasets, reported model-output tables, code templates,
+figures, and supplementary methodological documentation used to support transparency and
+reproducibility of the analytical workflow.
+
+No individual-level, identifiable, private, or sensitive personal data are included.
+
+The original official data sources should be cited in the manuscript according to the journal's
+reference and data-availability requirements.
